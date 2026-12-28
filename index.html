@@ -19,12 +19,17 @@
     <main id="inicio">
       <h1>Captura de vias</h1>
       <p id="aviso" role="alert"></p>
+      <section id="equipe" aria-labelledby="titulo-equipe" hidden>
+        <h2 id="titulo-equipe">Reparos de hoje</h2>
+        <ol id="paradas"></ol>
+        <button id="esquecer-rota" type="button">Tirar esta rota do celular</button>
+      </section>
       <button id="abrir" class="principal" type="button" disabled>Gravar viagem</button>
       <p class="discreto">No carro: uma foto a cada 5 metros, com o trajeto. Parado, não fotografa.</p>
       <button id="registrar" class="principal" type="button" disabled>Registrar problema</button>
       <p class="discreto">A pé: você fotografa e diz o que é.</p>
       <section id="registros" aria-labelledby="titulo-registros" hidden>
-        <h2 id="titulo-registros">Problemas registrados</h2>
+        <h2 id="titulo-registros">Fotos para entregar</h2>
         <p id="resumo-registros"></p>
         <button id="baixar-registros" type="button">Baixar</button>
         <button id="apagar-registros" type="button">Apagar os baixados</button>
@@ -61,6 +66,7 @@
     <form id="ficha" hidden>
       <h1>O que é?</h1>
       <img alt="Foto que você acabou de tirar" />
+      <fieldset id="perguntas">
       <div class="campo">
         <label for="tipo">Problema</label>
         <select id="tipo" name="tipo" required>
@@ -71,17 +77,25 @@
         <label for="detalhe">Descreva em poucas palavras, sem nomes nem placas</label>
         <input id="detalhe" name="detalhe" autocomplete="off" />
       </div>
-      <fieldset>
+      <fieldset class="opcoes">
         <legend>Gravidade</legend>
         <label><input type="radio" name="gravidade" value="1" required /> Leve</label>
         <label><input type="radio" name="gravidade" value="2" /> Média</label>
         <label><input type="radio" name="gravidade" value="3" /> Grave</label>
+      </fieldset>
       </fieldset>
       <button class="principal" type="submit">Salvar</button>
       <button id="refazer" type="button">Tirar outra foto</button>
       <button id="desistir" type="button">Cancelar</button>
     </form>
 
+    <template id="modelo-parada">
+      <li>
+        <p><strong class="local"></strong> <span class="problema"></span></p>
+        <a class="caminho" href="https://www.google.com/maps" target="_blank" rel="noopener">Ver o caminho</a>
+        <button class="fotografar" type="button"></button>
+      </li>
+    </template>
     <template id="modelo-viagem">
       <li>
         <p><strong class="quando"></strong> <span class="resumo"></span></p>
