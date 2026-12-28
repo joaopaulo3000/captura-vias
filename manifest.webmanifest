@@ -1,0 +1,10 @@
+{
+  "name": "Captura de vias",
+  "short_name": "Captura",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#1b1b1a",
+  "theme_color": "#ffc400",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
