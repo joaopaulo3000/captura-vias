@@ -46,12 +46,16 @@
     </main>
 
     <div id="enquadrar" hidden>
-      <video id="video" muted playsinline></video>
-      <div id="horizonte" class="horizonte"><span>Horizonte nesta linha</span></div>
-      <div class="barra">
+      <div class="visor">
+        <video id="video" muted playsinline></video>
+        <div id="horizonte" class="horizonte"><span>Horizonte nesta linha</span></div>
+      </div>
+      <div class="painel">
         <p><strong id="enquadre"></strong> <span id="gps"></span></p>
-        <button id="voltar" type="button">Voltar</button>
-        <button id="comecar" class="principal" type="button" disabled>Começar</button>
+        <div class="acoes">
+          <button id="comecar" class="principal" type="button" disabled>Começar</button>
+          <button id="voltar" type="button">Voltar</button>
+        </div>
       </div>
     </div>
 
