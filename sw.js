@@ -1,6 +1,6 @@
 // Guarda a página no celular, para abrir na rua sem internet. Com internet, usa sempre a versão nova.
 const GUARDADA = "captura";
-const ARQUIVOS = ["./", "captura.js", "captura.css", "manifest.webmanifest", "icone.svg"];
+const ARQUIVOS = ["./", "captura.js", "revelador.js", "captura.css", "manifest.webmanifest", "icone.svg"];
 
 self.addEventListener("install", (evento) => {
   self.skipWaiting();
