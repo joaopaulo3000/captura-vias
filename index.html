@@ -28,18 +28,27 @@
       <p class="discreto">No carro: uma foto a cada 5 metros, com o trajeto. Parado, não fotografa.</p>
       <button id="registrar" class="principal" type="button" disabled>Registrar problema</button>
       <p class="discreto">A pé: você fotografa e diz o que é.</p>
+      <section id="ligacao" aria-labelledby="titulo-ligacao" hidden>
+        <h2 id="titulo-ligacao">Ligado ao sistema</h2>
+        <p id="ligado"></p>
+        <p id="envio" role="status"></p>
+        <button id="enviar" type="button">Enviar agora</button>
+        <button id="desligar" type="button">Desligar</button>
+        <label class="marcar"><input id="dados-moveis" type="checkbox" /> Enviar também pelos dados móveis</label>
+        <p class="discreto">As fotos vão sem borrado, só ao servidor da cidade, que as borra e apaga o arquivo.</p>
+      </section>
       <section id="registros" aria-labelledby="titulo-registros" hidden>
         <h2 id="titulo-registros">Fotos para entregar</h2>
         <p id="resumo-registros"></p>
         <button id="baixar-registros" type="button">Baixar</button>
-        <button id="apagar-registros" type="button">Apagar os baixados</button>
+        <button id="apagar-registros" type="button">Apagar os entregues</button>
       </section>
       <section aria-labelledby="titulo-viagens">
         <h2 id="titulo-viagens">Viagens neste celular</h2>
         <p id="sem-viagens">Nenhuma viagem ainda.</p>
         <ul id="viagens"></ul>
         <p class="discreto">
-          As fotos mostram pessoas e placas. Ficam só neste celular, até você baixar o arquivo e apagar aqui.
+          As fotos mostram pessoas e placas. Ficam neste celular até você apagar aqui, mesmo depois de entregues.
           <span id="espaco"></span>
         </p>
       </section>

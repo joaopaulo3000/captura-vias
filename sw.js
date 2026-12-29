@@ -10,7 +10,9 @@ self.addEventListener("install", (evento) => {
 self.addEventListener("activate", (evento) => evento.waitUntil(self.clients.claim()));
 
 self.addEventListener("fetch", (evento) => {
-  if (evento.request.method === "GET") evento.respondWith(responder(evento.request));
+  // as chamadas ao servidor ficam de fora: guardar uma resposta mostraria dados velhos
+  const daPagina = evento.request.url.startsWith(self.registration.scope);
+  if (evento.request.method === "GET" && daPagina) evento.respondWith(responder(evento.request));
 });
 
 async function responder(pedido) {
